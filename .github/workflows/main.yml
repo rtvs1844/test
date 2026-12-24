@@ -370,4 +370,4 @@ jobs:
           if (Test-Path $ts) { & $ts logout }
           Unregister-ScheduledTask -TaskName TechDecodeWelcome -Confirm:$false -ErrorAction SilentlyContinue
           Write-Host 'Session ended. The hosted runner and its files are temporary.'
-          exit 0.
+          exit 0
